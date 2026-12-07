@@ -1,0 +1,18 @@
+# Виртуальное окружение и кэши
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Сборка Python и C++
+build/
+dist/
+*.egg-info/
+*.pyc
+*.so
+*.pyd
+
+# Повторные эксперименты
+reproduced/
+
+.DS_Store
